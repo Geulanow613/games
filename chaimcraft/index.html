@@ -17,6 +17,7 @@
 <script>window.CC_PUBLIC=1;</script>
 <style>#ccHubBack{position:fixed;left:8px;bottom:8px;z-index:2147483000;font:600 12px/1 system-ui,sans-serif;color:#fff;background:rgba(0,0,0,.45);padding:7px 10px;border-radius:14px;text-decoration:none;opacity:.55}#ccHubBack:hover{opacity:1}</style>
 <script>(function(){try{if(window.parent!==window&&window.parent.__mdashHub)return;}catch(e){}
+if(/[?&]solo=1/.test(location.search))return;
 var a=document.createElement('a');a.id='ccHubBack';a.href='../index.html';a.textContent='← More games';
 function add(){if(document.body)document.body.appendChild(a);else document.addEventListener('DOMContentLoaded',add);}add();})();</script>
 <script>(function(){try{if(window.parent!==window&&window.parent.__mdashHub)return;}catch(e){}
@@ -32,7 +33,7 @@ b.onclick=function(e){e.stopPropagation();try{if(fe()){ex.call(document);}else{v
 document.addEventListener('fullscreenchange',sync);document.addEventListener('webkitfullscreenchange',sync);
 function add(){if(document.body)document.body.appendChild(b);else document.addEventListener('DOMContentLoaded',add);}add();})();</script>
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
-<script>window.CC_STAMP="20261125215132";(function(){try{var me=window.CC_STAMP;fetch(location.pathname.replace(/[^/]*$/,"")+"version.txt?_="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():"";}).then(function(t){var m=/^(\d{14})/.exec((t||"").trim());if(m&&m[1]!==me&&m[1]>me){var u=location.pathname+"?v="+m[1];try{if(sessionStorage.getItem("ccRefreshed")===m[1])return;sessionStorage.setItem("ccRefreshed",m[1]);}catch(e){}location.replace(u);}}).catch(function(){});}catch(e){}})();</script>
+<script>window.CC_STAMP="20261125215132";(function(){try{var me=window.CC_STAMP;fetch(location.pathname.replace(/[^/]*$/,"")+"version.txt?_="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():"";}).then(function(t){var m=/^(\d{14})/.exec((t||"").trim());if(m&&m[1]!==me&&m[1]>me){var u=location.pathname+"?v="+m[1]+(/[?&]solo=1/.test(location.search)?"&solo=1":"");try{if(sessionStorage.getItem("ccRefreshed")===m[1])return;sessionStorage.setItem("ccRefreshed",m[1]);}catch(e){}location.replace(u);}}).catch(function(){});}catch(e){}})();</script>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
